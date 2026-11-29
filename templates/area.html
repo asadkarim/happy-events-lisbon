@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% import "parts.html" as p with context %}
+{% set crumbs = [(ui.crumb_home, link('home')), (ui.nav_areas, link('areas')), (area.name, '')] %}
+{% block main %}
+<section class="band"><div class="wrap two">
+  <div><p class="eyebrow">Happy Events Photo Booth · {{ area.name }}</p><h1 style="margin:14px 0">{{ ui.area_h1.format(a=area.name) | safe }}</h1>
+    <p class="answer">{{ T(area.intro) }}</p>
+    <p class="lede" style="margin-top:14px"><b>{{ ui.area_focus.format(a=area.name) }}:</b> {{ T(area.focus) }}</p>
+    <p class="cta-row" style="margin-top:20px"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a><a class="btn btn-line" href="#booths">{{ ui.hero_more }}</a></p></div>
+  <figure class="frame" style="margin:0"><img src="{{ r }}assets/img/{{ area.image }}.webp" alt="{{ ui.area_img_alt }}" loading="lazy"></figure>
+</div></section>
+<section class="band blush" id="booths"><div class="wrap"><div class="head"><h2>{{ ui.area_booths_h2.format(a=area.name) }}</h2><p class="lede">{{ ui.booths_lede }}</p></div>{{ p.booth_cards() }}</div></section>
+<section class="band"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.incl_eyebrow }}</p><h2>{{ ui.incl_h2 }}</h2></div>{{ p.included() }}</div></section>
+<section class="band blush"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.steps_eyebrow }}</p><h2>{{ ui.steps_h2 }}</h2></div>{{ p.steps() }}</div></section>
+<section class="band"><div class="wrap two"><div><p class="eyebrow">{{ ui.faq_eyebrow }}</p><h2 style="margin-top:14px">{{ ui.faq_h2 }}</h2></div><div>{{ p.faq(site.faq[:4]) }}</div></div></section>
+<section class="band blush"><div class="wrap"><div class="head"><h2>{{ ui.area_other }}</h2></div>{{ p.area_grid(area.slug) }}</div></section>
+{% endblock %}

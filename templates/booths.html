@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "parts.html" as p with context %}
+{% set crumbs = [(ui.crumb_home, link('home')), (ui.nav_booths, '')] %}
+{% block main %}
+<section class="band"><div class="wrap"><div class="head"><h1>{{ ui.booths_h1 | safe }}</h1><p class="lede">{{ ui.booths_intro }}</p></div>
+{{ p.booth_cards(True) }}{{ p.help_card() }}</div></section>
+<section class="band blush"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.incl_eyebrow }}</p><h2>{{ ui.incl_h2 }}</h2></div>{{ p.included() }}</div></section>
+{% endblock %}

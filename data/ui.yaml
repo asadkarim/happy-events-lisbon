@@ -1,0 +1,258 @@
+# Interface text and page titles, Portuguese (pt) and English (en).
+pt:
+  html_lang: pt-PT
+  lang_name: Português
+  switch: English
+  skip: Saltar para o conteúdo
+  tagline: Photo Booth · Lisboa
+  nav_booths: Cabines
+  nav_weddings: Casamentos
+  nav_corporate: Empresas
+  nav_areas: Zonas
+  nav_faq: Perguntas
+  nav_contact: Contacto
+  cta_date: Ver disponibilidade
+  cta_quote: Pedir orçamento
+  cta_menu: Menu
+  email_us: Enviar email
+  title_home: Aluguer de Photo Booth em Lisboa | Happy Events Photo Booth
+  meta_home: Aluguer de photo booth em Lisboa para casamentos, eventos corporativos e festas. Photo booth com impressões, plataforma 360º, glam booth e mais, com assistente e template personalizado.
+  title_booths: Cabines de Photo Booth para Alugar em Lisboa | Happy Events
+  meta_booths: Seis cabines para alugar em Lisboa - photo booth com impressões, plataforma 360º, glam booth, cabine LED, itinerante e selfie booth digital.
+  title_weddings: Photo Booth para Casamentos em Lisboa, Sintra e Cascais | Happy Events
+  meta_weddings: Photo booth para casamentos em Lisboa, Sintra, Cascais e arredores. Impressões ilimitadas, plataforma 360º, template a condizer com os convites e assistente.
+  title_corporate: Photo Booth para Eventos Corporativos em Lisboa | Happy Events
+  meta_corporate: Photo booth para festas de empresa, conferências e ativações de marca em Lisboa, Parque das Nações e Oeiras. Overlays com logótipo e partilha imediata.
+  title_areas: Zonas Onde Alugamos Photo Booth | Lisboa e Arredores | Happy Events
+  meta_areas: Alugamos photo booth em Lisboa, Parque das Nações, Oeiras, Sintra, Cascais, Estoril, Almada, Loures, Amadora e Setúbal.
+  title_area: "Aluguer de Photo Booth em {a} | Happy Events Lisboa"
+  meta_area: "Aluguer de photo booth em {a} para casamentos, eventos de empresa e festas. Impressões, plataforma 360º, assistente e template personalizado."
+  title_faq: Perguntas Frequentes sobre Aluguer de Photo Booth | Happy Events Lisboa
+  meta_faq: Respostas sobre preços, impressões, espaço, reservas e zonas para alugar um photo booth em Lisboa.
+  title_contact: Contacto e Orçamento | Happy Events Photo Booth Lisboa
+  meta_contact: Peçam orçamento para alugar um photo booth em Lisboa. Enviem a data e o local e respondemos com o preço com a deslocação incluída.
+  # home
+  hero_eyebrow: Photo booth premiado · agora em Lisboa
+  hero_h1: Aluguer de <em>photo booth</em> em Lisboa.
+  hero_answer: A Happy Events Photo Booth aluga photo booths com impressões ilimitadas, plataformas 360º e glam booths para casamentos, eventos corporativos, aniversários e batizados em Lisboa e arredores. Templates personalizados, um assistente dedicado e uma experiência de que os convidados vão falar.
+  hero_more: Ver as cabines
+  hero_caption: Convidados reais. Impressões reais.
+  hero_alt: Photo booth com impressões numa receção de casamento, com a tira de fotos do casal
+  trust1: "<b>The Knot</b> Hall of Fame"
+  trust2: "<b>Best of Weddings</b> 2023–2026"
+  trust3: "<b>Português</b> e <b>English</b>"
+  awards: Photo booth premiado
+  new_eyebrow: Novidade
+  new_title: De Atlanta para <em>Lisboa</em>
+  new_text: Depois de mais de 200 eventos e de vários prémios nos Estados Unidos, trouxemos a mesma equipa, as mesmas cabines e o mesmo nível de serviço para Lisboa. Estamos a aceitar reservas para 2026 e 2027.
+  booths_eyebrow: Escolham a vossa cabine
+  booths_h2: Seis cabines. <em>Um só padrão de excelência.</em>
+  booths_lede: A mais pedida é o photo booth com impressões. Todas incluem assistente, template personalizado e partilha imediata.
+  most_booked: Mais pedida
+  details: Detalhes
+  help_eyebrow: Ajuda
+  help_h3: Não sabem qual escolher?
+  help_text: Contem-nos sobre o evento e o número de convidados. Recomendamos a cabine certa e enviamos um orçamento no mesmo dia.
+  help_cta: Pedir recomendação
+  design_eyebrow: Design personalizado
+  design_h2: Cada impressão é <em>desenhada para o vosso evento</em>
+  design_text: Enviem-nos as cores, os nomes e a data. A nossa equipa cria o template ou overlay e envia para aprovação antes do evento.
+  design_bullets: [Revisões ilimitadas antes do evento, Nomes monogramas logótipos e hashtags, O mesmo design nas impressões GIFs e galeria]
+  design_alt: Duas tiras de fotos personalizadas impressas pelo photo booth
+  service_eyebrow: Serviço completo
+  service_h2: Um assistente profissional <em>trata de tudo</em>
+  service_text: Chegamos cedo, montamos, testamos a luz e ficamos com os convidados até ao fim. Depois da última foto, desmontamos tudo. Não têm de fazer nada.
+  service_bullets: [Flash de estúdio e câmaras de qualidade profissional, Adereços escolhidos para o vosso tema, Galeria online depois do evento]
+  service_alt: Photo booth e estação de impressão montados num casamento ao ar livre junto a um lago
+  steps_eyebrow: Como funciona
+  steps_h2: Do pedido à galeria em quatro passos
+  steps:
+    - [Vejam a data, Digam-nos a data o local e o tipo de evento. Enviamos um orçamento com a deslocação incluída.]
+    - [Escolham o visual, Escolham a cabine o fundo e os adereços. Desenhamos o template com os vossos nomes data ou logótipo.]
+    - [Nós tratamos da cabine, Chegamos cedo montamos ficamos com os convidados e desmontamos no fim.]
+    - [Revivam o dia, Todas as fotos e vídeos ficam na vossa galeria online prontos a descarregar e partilhar.]
+  incl_eyebrow: Pacotes
+  incl_h2: Tudo o que precisam já vem incluído
+  incl_h3: Incluído em todas as cabines
+  addons_h3: Extras populares
+  price_h3: Preços
+  price_text: Os preços dependem da cabine, das horas, da data e do local. Enviem-nos os detalhes e recebem um orçamento completo com a deslocação incluída, normalmente no mesmo dia.
+  events_eyebrow: Eventos
+  events_h2: Feito para os momentos de que toda a gente fala
+  areas_eyebrow: Onde trabalhamos
+  areas_h2: Aluguer de photo booth em Lisboa e arredores
+  areas_lede: Estamos em Lisboa e vamos até ao vosso espaço em toda a área metropolitana. Estas são as zonas onde mais trabalhamos.
+  reviews_eyebrow: Opiniões
+  reviews_h2: O que dizem os nossos clientes
+  reviews_note: Opiniões de clientes dos nossos eventos em Atlanta, EUA. As primeiras opiniões de Lisboa chegam em breve.
+  faq_eyebrow: Perguntas
+  faq_h2: Perguntas sobre aluguer de photo booth
+  faq_more: Mais respostas na página de perguntas frequentes.
+  cta_h2: A vossa data ainda está livre?
+  cta_lede: Enviem-nos a data e o local. Confirmamos a disponibilidade e enviamos o orçamento com a deslocação incluída.
+  contact_email: Email
+  contact_phone: Telefone / WhatsApp
+  contact_base: Base
+  contact_base_text: Lisboa · servimos toda a área metropolitana de Lisboa
+  footer_text: Aluguer de photo booth e plataforma 360º para casamentos, eventos corporativos, aniversários e batizados em Lisboa e arredores.
+  footer_booths: Cabines
+  footer_areas: Zonas
+  footer_company: Empresa
+  footer_atlanta: Happy Events em Atlanta (EUA)
+  all_areas: Todas as zonas
+  crumb_home: Início
+  # booths page
+  booths_h1: Cabines de photo booth para <em>alugar em Lisboa</em>
+  booths_intro: Seis formas de pôr os vossos convidados a sorrir. Todas incluem entrega, montagem, assistente, template personalizado e partilha digital.
+  # event pages
+  weddings_h1: Photo booth para <em>casamentos</em> em Lisboa
+  weddings_intro: Do palácio em Sintra à quinta em Loures ou ao hotel em Cascais, levamos o photo booth até ao vosso casamento e cuidamos de tudo para que só tenham de aproveitar.
+  weddings_points: [Template a condizer com os convites e o menu, Livro de convidados com scrapbook com uma cópia de cada impressão, Plataforma 360º para a entrada na pista, Audio guest book para mensagens de voz, Equipa que fala português e inglês para casamentos de destino]
+  weddings_image: assets/img/mr-mrs.webp
+  weddings_alt: Noivos a segurar placas Mr e Mrs no photo booth
+  corporate_h1: Photo booth para <em>eventos corporativos</em> em Lisboa
+  corporate_intro: Festas de Natal de empresa, conferências no Parque das Nações, team buildings em Oeiras e ativações de marca em toda a cidade. O photo booth põe a vossa marca no telemóvel de cada convidado.
+  corporate_points: [Overlays e impressões com o vosso logótipo, Néon personalizado com o nome da empresa, Recolha de emails e dados com consentimento (opcional), Partilha imediata para redes sociais, Galeria online para a equipa de marketing, Fatura com NIF]
+  corporate_image: assets/img/corp-neon.webp
+  corporate_alt: Convidado num evento corporativo junto a um néon personalizado
+  why_h2: Porquê a Happy Events
+  # areas
+  areas_h1: Zonas onde <em>alugamos photo booth</em>
+  area_h1: "Aluguer de photo booth em <em>{a}</em>"
+  area_focus: Mais pedido em {a}
+  area_booths_h2: "Cabines disponíveis em {a}"
+  area_other: Outras zonas
+  area_img_alt: Convidados reais a divertirem-se no photo booth da Happy Events
+  # faq / contact
+  faq_h1: Perguntas <em>frequentes</em>
+  contact_h1: Peçam o vosso <em>orçamento</em>
+  contact_intro: A forma mais rápida é o formulário de reserva. Digam-nos a data, o local, o tipo de evento e o número de convidados, e respondemos com a disponibilidade e o preço.
+  contact_form: Abrir formulário de reserva
+  not_found: Página não encontrada
+  not_found_text: Esta página não existe. Voltem à página inicial.
+en:
+  html_lang: en
+  lang_name: English
+  switch: Português
+  skip: Skip to content
+  tagline: Photo Booth · Lisbon
+  nav_booths: Booths
+  nav_weddings: Weddings
+  nav_corporate: Corporate
+  nav_areas: Areas
+  nav_faq: FAQ
+  nav_contact: Contact
+  cta_date: Check my date
+  cta_quote: Get a quote
+  cta_menu: Menu
+  email_us: Email us
+  title_home: Photo Booth Rental in Lisbon, Portugal | Happy Events Photo Booth
+  meta_home: Photo booth rental in Lisbon for weddings, corporate events and parties. Photo booth with prints, 360 video booth, glam booth and more, with an attendant and a custom template.
+  title_booths: Photo Booths for Rent in Lisbon | Happy Events
+  meta_booths: Six booths to rent in Lisbon - photo booth with prints, 360 video booth, glam booth, enclosed LED booth, roaming booth and digital selfie booth.
+  title_weddings: Wedding Photo Booth in Lisbon, Sintra and Cascais | Happy Events
+  meta_weddings: Wedding photo booth rental in Lisbon, Sintra, Cascais and nearby. Unlimited prints, 360 booth, templates matched to your invitations and an attendant.
+  title_corporate: Corporate Event Photo Booth in Lisbon | Happy Events
+  meta_corporate: Photo booth for company parties, conferences and brand activations in Lisbon, Parque das Nações and Oeiras. Logo overlays and instant sharing.
+  title_areas: Areas We Serve | Photo Booth Rental Lisbon and Nearby | Happy Events
+  meta_areas: We rent photo booths in Lisbon, Parque das Nações, Oeiras, Sintra, Cascais, Estoril, Almada, Loures, Amadora and Setúbal.
+  title_area: "Photo Booth Rental in {a} | Happy Events Lisbon"
+  meta_area: "Photo booth rental in {a} for weddings, company events and parties. Prints, 360 booth, an attendant and a custom template."
+  title_faq: Photo Booth Rental FAQ | Happy Events Lisbon
+  meta_faq: Answers on prices, prints, space, booking and areas for renting a photo booth in Lisbon.
+  title_contact: Contact and Quote | Happy Events Photo Booth Lisbon
+  meta_contact: Ask for a photo booth quote in Lisbon. Send your date and venue and we reply with a price with travel included.
+  hero_eyebrow: Award-winning photo booth · now in Lisbon
+  hero_h1: Photo booth rental in <em>Lisbon</em>.
+  hero_answer: Happy Events Photo Booth rents photo booths with unlimited prints, 360 video booths and glam booths for weddings, corporate events, birthdays and christenings in Lisbon and the surrounding area. Custom templates, a dedicated attendant and an experience your guests will talk about.
+  hero_more: View the booths
+  hero_caption: Real guests. Real prints.
+  hero_alt: Photo booth with prints at a wedding reception, shown with the couple's photo strip
+  trust1: "<b>The Knot</b> Hall of Fame"
+  trust2: "<b>Best of Weddings</b> 2023–2026"
+  trust3: "<b>English</b> and <b>Português</b>"
+  awards: Award-winning photo booth
+  new_eyebrow: New
+  new_title: From Atlanta to <em>Lisbon</em>
+  new_text: After more than 200 events and several awards in the United States, we brought the same team, the same booths and the same standard of service to Lisbon. We are now taking bookings for 2026 and 2027.
+  booths_eyebrow: Pick your booth
+  booths_h2: Six booths. <em>One standard of excellence.</em>
+  booths_lede: Our most booked is the photo booth with prints. Every booth comes with an attendant, a custom template and instant sharing.
+  most_booked: Most booked
+  details: Details
+  help_eyebrow: Concierge
+  help_h3: Not sure which booth fits?
+  help_text: Tell us about your event and guest count. We'll recommend the right booth and send a quote the same day.
+  help_cta: Get a recommendation
+  design_eyebrow: Custom design
+  design_h2: Every print is <em>designed for your event</em>
+  design_text: Send us your colors, names and date. Our designers build your print or video overlay and send it for approval before the event.
+  design_bullets: [Unlimited revisions before your event, Names monograms logos and hashtags, Matching design on prints GIFs and the gallery]
+  design_alt: Two custom photo strips printed by the photo booth
+  service_eyebrow: White-glove service
+  service_h2: A professional attendant <em>runs everything</em>
+  service_text: We arrive early, set up, test every light and stay with your guests all night, then pack up after the last photo. You never lift a finger.
+  service_bullets: [Studio flash lighting and pro-quality cameras, Props styled to your theme, Online gallery after the event]
+  service_alt: Photo booth kiosk and print station at a lakeside outdoor wedding
+  steps_eyebrow: How it works
+  steps_h2: From inquiry to gallery in four steps
+  steps:
+    - [Check your date, Tell us the date venue and type of event. We send a quote with travel included.]
+    - [Design your look, Pick a booth backdrop and props. We design your template with your names date or logo.]
+    - [We run the booth, We arrive early set up stay with your guests the whole time and pack up after.]
+    - [Relive it, Every photo and video lands in your online gallery ready to download and share.]
+  incl_eyebrow: Packages
+  incl_h2: Everything you need is already in the package
+  incl_h3: Included with every booth
+  addons_h3: Popular add-ons
+  price_h3: Pricing
+  price_text: Prices depend on the booth, hours, date and venue. Send us the details and you get a full quote with travel included, usually the same day.
+  events_eyebrow: Events
+  events_h2: Made for the moments people talk about
+  areas_eyebrow: Where we work
+  areas_h2: Photo booth rental across Lisbon and nearby
+  areas_lede: We are based in Lisbon and come to your venue anywhere in the metro area. These are the areas we work in most.
+  reviews_eyebrow: Reviews
+  reviews_h2: What our clients say
+  reviews_note: Reviews from clients at our events in Atlanta, USA. Our first Lisbon reviews are coming soon.
+  faq_eyebrow: FAQ
+  faq_h2: Photo booth rental questions, answered
+  faq_more: More answers on the FAQ page.
+  cta_h2: Is your date still open?
+  cta_lede: Send us your date and venue. We confirm availability and send your quote with travel included.
+  contact_email: Email
+  contact_phone: Phone / WhatsApp
+  contact_base: Based in
+  contact_base_text: Lisbon · serving the whole Lisbon metro area
+  footer_text: Photo booth and 360 video booth rental for weddings, corporate events, birthdays and christenings in Lisbon and nearby.
+  footer_booths: Booths
+  footer_areas: Areas
+  footer_company: Company
+  footer_atlanta: Happy Events in Atlanta (USA)
+  all_areas: All areas
+  crumb_home: Home
+  booths_h1: Photo booths for rent <em>in Lisbon</em>
+  booths_intro: Six ways to get your guests smiling. Every booth includes delivery, setup, an attendant, a custom template and digital sharing.
+  weddings_h1: Wedding <em>photo booth</em> in Lisbon
+  weddings_intro: From a palace in Sintra to a quinta in Loures or a hotel in Cascais, we bring the booth to your wedding and handle everything so you can simply enjoy it.
+  weddings_points: [Template matched to your invitations and menu, Scrapbook guest book with a copy of every print, 360 booth for the dance-floor entrance, Audio guest book for voice messages, English and Portuguese speaking team for destination weddings]
+  weddings_image: assets/img/mr-mrs.webp
+  weddings_alt: Couple holding Mr and Mrs signs in the photo booth
+  corporate_h1: Photo booth for <em>corporate events</em> in Lisbon
+  corporate_intro: Company Christmas parties, conferences in Parque das Nações, team buildings in Oeiras and brand activations all over the city. The booth puts your brand on every guest's phone.
+  corporate_points: [Overlays and prints with your logo, Custom neon with your company name, Opt-in email and data capture (optional), Instant sharing to social media, Online gallery for your marketing team, Invoices with your company tax number]
+  corporate_image: assets/img/corp-neon.webp
+  corporate_alt: Corporate guest beside a custom neon sign
+  why_h2: Why Happy Events
+  areas_h1: Areas where we <em>rent photo booths</em>
+  area_h1: "Photo booth rental in <em>{a}</em>"
+  area_focus: Most booked in {a}
+  area_booths_h2: "Booths available in {a}"
+  area_other: Other areas
+  area_img_alt: Real guests having fun in the Happy Events photo booth
+  faq_h1: Frequently asked <em>questions</em>
+  contact_h1: Get your <em>quote</em>
+  contact_intro: The fastest way is the booking form. Tell us your date, venue, type of event and guest count, and we reply with availability and price.
+  contact_form: Open the booking form
+  not_found: Page not found
+  not_found_text: This page does not exist. Go back to the home page.

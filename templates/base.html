@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="{{ ui.html_lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{ title }}</title>
+<meta name="description" content="{{ desc }}">
+<link rel="canonical" href="{{ site.url }}/{{ path }}">
+<link rel="alternate" hreflang="pt-PT" href="{{ site.url }}/{{ paths[key].pt }}">
+<link rel="alternate" hreflang="en" href="{{ site.url }}/{{ paths[key].en }}">
+<link rel="alternate" hreflang="x-default" href="{{ site.url }}/{{ paths[key].pt }}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:locale" content="{{ 'pt_PT' if lang == 'pt' else 'en_GB' }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ site.url }}/{{ path }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/hero-andrea-anderson.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a09">
+<meta name="geo.region" content="PT-11">
+<meta name="geo.placename" content="Lisboa">
+<link rel="icon" href="{{ r }}assets/img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="{{ r }}assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="{{ r }}assets/css/site.css">
+<style>.lang{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1px solid currentColor;padding:6px 10px;border-radius:999px}.note{font-size:.85rem;color:var(--muted);margin-top:14px}.area-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}.area-grid a{display:block;padding:18px 20px;border:1px solid rgba(0,0,0,.12);border-radius:14px;text-decoration:none}.area-grid a b{display:block;font-size:1.15rem}.area-grid a span{font-size:.9rem;color:var(--muted)}</style>
+<script type="application/ld+json">{{ schema | safe }}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{ ui.skip }}</a>
+<header class="site band">
+  <div class="wrap nav">
+    <a class="wordmark" href="{{ link('home') }}" aria-label="{{ site.name }}"><b>HAPPY EVENTS</b><span>{{ ui.tagline }}</span></a>
+    <ul class="menu" id="menu">
+      <li><a href="{{ link('booths') }}">{{ ui.nav_booths }}</a></li>
+      <li><a href="{{ link('weddings') }}">{{ ui.nav_weddings }}</a></li>
+      <li><a href="{{ link('corporate') }}">{{ ui.nav_corporate }}</a></li>
+      <li><a href="{{ link('areas') }}">{{ ui.nav_areas }}</a>
+        <ul class="sub">{% for a in site.areas %}<li><a href="{{ link('area-' ~ a.slug) }}">{{ a.name }}</a></li>{% endfor %}</ul></li>
+      <li><a href="{{ link('faq') }}">{{ ui.nav_faq }}</a></li>
+      <li><a href="{{ link('contact') }}">{{ ui.nav_contact }}</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="lang" href="{{ link(key, other) }}" hreflang="{{ other }}" lang="{{ other }}">{{ ui.switch }}</a>
+      <a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a>
+      <button class="burger" type="button" aria-controls="menu" aria-expanded="false">{{ ui.cta_menu }}</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+{% if crumbs is defined %}<nav class="crumbs band" aria-label="Breadcrumb"><ol class="wrap">{% for c in crumbs %}<li>{% if not loop.last %}<a href="{{ c[1] }}">{{ c[0] }}</a>{% else %}<span aria-current="page">{{ c[0] }}</span>{% endif %}</li>{% endfor %}</ol></nav>{% endif %}
+{% block main %}{% endblock %}
+<section class="band cta-band" id="contact">
+  <div class="wrap">
+    <div style="display:grid;gap:18px;min-width:0">
+      <h2>{{ ui.cta_h2 }}</h2>
+      <p class="lede">{{ ui.cta_lede }}</p>
+      <div class="cta-row"><a class="btn btn-sun" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a></div>
+    </div>
+    <address class="contact" style="font-style:normal">
+      {% if site.phone %}<div><small>{{ ui.contact_phone }}</small><a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a></div>{% endif %}
+      <div><small>{{ ui.contact_email }}</small><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+      <div><small>{{ ui.contact_base }}</small>{{ ui.contact_base_text }}</div>
+    </address>
+  </div>
+</section>
+</main>
+<footer class="site band">
+  <div class="wrap">
+    <div class="cols">
+      <div><h3>{{ site.name }}</h3><p>{{ ui.footer_text }}</p>
+        <p style="margin-top:12px">{% if site.phone %}<a href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a><br>{% endif %}<a href="mailto:{{ site.email }}">{{ site.email }}</a></p></div>
+      <div><h3>{{ ui.footer_booths }}</h3><ul>{% for b in site.booths %}<li><a href="{{ link('booths') }}#{{ b.key }}">{{ T(b.name) }}</a></li>{% endfor %}</ul></div>
+      <div><h3>{{ ui.footer_areas }}</h3><ul>{% for a in site.areas %}<li><a href="{{ link('area-' ~ a.slug) }}">{{ a.name }}</a></li>{% endfor %}</ul></div>
+      <div><h3>{{ ui.footer_company }}</h3><ul><li><a href="{{ link('weddings') }}">{{ ui.nav_weddings }}</a></li><li><a href="{{ link('corporate') }}">{{ ui.nav_corporate }}</a></li><li><a href="{{ link('faq') }}">{{ ui.nav_faq }}</a></li><li><a href="{{ link('contact') }}">{{ ui.nav_contact }}</a></li><li><a href="{{ site.atlanta_site }}" rel="noopener">{{ ui.footer_atlanta }}</a></li></ul></div>
+    </div>
+    <div class="base">
+      <span>© {{ year }} {{ site.name }} · Lisboa, Portugal</span>
+      <span><a href="{{ site.instagram }}" rel="noopener">Instagram</a> · <a href="{{ link(key, other) }}" hreflang="{{ other }}">{{ ui.switch }}</a></span>
+    </div>
+  </div>
+</footer>
+<div class="mbar"><a class="btn btn-line" href="mailto:{{ site.email }}">{{ ui.email_us }}</a><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a></div>
+<script>
+(function(){var b=document.querySelector('.burger'),m=document.getElementById('menu');if(!b)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});})();
+</script>
+</body>
+</html>

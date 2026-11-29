@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% import "parts.html" as p with context %}
+{% set crumbs = [(ui.crumb_home, link('home')), (ui.nav_faq, '')] %}
+{% block main %}
+<section class="band"><div class="wrap narrow"><h1 style="margin-bottom:24px">{{ ui.faq_h1 | safe }}</h1>{{ p.faq(site.faq) }}</div></section>
+{% endblock %}

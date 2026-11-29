@@ -1,0 +1,78 @@
+{% macro check() %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>{% endmacro %}
+
+{% macro booth_cards(full=False) %}
+<div class="grid3 booth-grid">
+{% for b in site.booths %}
+  <article class="card booth-card" id="{{ b.key }}">
+    <a href="{{ link('booths') }}#{{ b.key }}" class="img-link"><img src="{{ r }}{{ b.image }}" alt="{{ T(b.alt) }}" loading="lazy" width="1200" height="800"></a>
+    <div class="body">
+      {% if loop.first %}<span class="pill">{{ ui.most_booked }}</span>{% endif %}
+      <h3>{{ T(b.name) }}</h3>
+      {% if site.prices.get(b.key) %}<p class="price">{{ 'Desde' if lang == 'pt' else 'From' }} €{{ site.prices[b.key] }} <small>/ {{ site.price_hours }} h</small></p>{% endif %}
+      <p>{{ T(b.summary) }}</p>
+      {% if full %}<ul class="dots">{% for f in T(b.features) %}<li>{{ f }}</li>{% endfor %}</ul>{% endif %}
+      <p class="card-actions"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_quote }}</a>{% if not full %}<a class="more" href="{{ link('booths') }}#{{ b.key }}">{{ ui.details }} &rarr;</a>{% endif %}</p>
+    </div>
+  </article>
+{% endfor %}
+</div>
+{% endmacro %}
+
+{% macro help_card() %}
+<div class="card help-card" style="margin-top:24px"><div class="body">
+  <p class="eyebrow">{{ ui.help_eyebrow }}</p><h3>{{ ui.help_h3 }}</h3><p>{{ ui.help_text }}</p>
+  <p class="card-actions"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.help_cta }}</a></p>
+</div></div>
+{% endmacro %}
+
+{% macro split(img, alt, eyebrow, title, text, bullets, flip=False) %}
+<div class="split{% if flip %} flip{% endif %}">
+  <figure class="frame" style="margin:0"><img src="{{ r }}{{ img }}" alt="{{ alt }}" loading="lazy"></figure>
+  <div class="split-copy"><p class="eyebrow">{{ eyebrow }}</p><h2>{{ title | safe }}</h2><p class="lede">{{ text }}</p>
+    <ul class="checks" style="grid-template-columns:1fr">{% for x in bullets %}<li>{{ check() }}{{ x }}</li>{% endfor %}</ul></div>
+</div>
+{% endmacro %}
+
+{% macro awards() %}
+<section class="awards band" aria-label="Awards"><div class="wrap">
+  <p class="eyebrow" style="text-align:center">{{ ui.awards }}</p>
+  <ul class="badge-row">{% for a in site.awards %}<li><img src="{{ r }}{{ a.img }}" alt="{{ a.name }}" width="120" height="120" loading="lazy"></li>{% endfor %}</ul>
+</div></section>
+{% endmacro %}
+
+{% macro steps() %}
+<ol class="steps">{% for s in ui.steps %}<li><h3>{{ s[0] }}</h3><p>{{ s[1] }}</p></li>{% endfor %}</ol>
+{% endmacro %}
+
+{% macro included() %}
+<div class="incl">
+  <div class="panel"><h3>{{ ui.incl_h3 }}</h3>
+    <ul class="checks">{% for i in T(site.included) %}<li>{{ check() }}{{ i }}</li>{% endfor %}</ul></div>
+  <div style="display:grid;gap:24px;align-content:start;min-width:0">
+    <div class="panel"><h3>{{ ui.addons_h3 }}</h3><ul class="chips">{% for a in T(site.addons) %}<li>{{ a }}</li>{% endfor %}</ul></div>
+    <div class="dark-box"><h3>{{ ui.price_h3 }}</h3><p style="opacity:.9">{{ ui.price_text }}</p>
+      <a class="btn btn-sun" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_quote }}</a></div>
+  </div>
+</div>
+{% endmacro %}
+
+{% macro events() %}
+<div class="events">{% for e in site.events %}
+  <figure class="event"><img src="{{ r }}{{ e.image }}" alt="{{ T(e.alt) }}" loading="lazy" width="1200" height="800"><figcaption><h3>{{ T(e.name) }}</h3><p>{{ T(e.text) }}</p></figcaption></figure>
+{% endfor %}</div>
+{% endmacro %}
+
+{% macro reviews() %}
+<div class="grid2">{% for r_ in site.reviews %}
+  <figure class="review"><blockquote>&ldquo;{{ r_.text }}&rdquo;</blockquote><figcaption><b>{{ r_.name }}</b><span><span class="stars" aria-label="5/5">★★★★★</span> {{ r_.event }} · Atlanta, USA</span></figcaption></figure>
+{% endfor %}</div>
+<p class="note">{{ ui.reviews_note }}</p>
+{% endmacro %}
+
+{% macro faq(items) %}
+{% for f in items %}<details{% if loop.first %} open{% endif %}><summary>{{ T(f.q) }}</summary><p>{{ T(f.a) }}</p></details>{% endfor %}
+{% endmacro %}
+
+{% macro area_grid(exclude=None) %}
+<div class="area-grid">{% for a in site.areas if a.slug != exclude %}<a href="{{ link('area-' ~ a.slug) }}"><b>{{ a.name }}</b><span>{{ T(a.focus) }}</span></a>{% endfor %}</div>
+{% endmacro %}

@@ -1,0 +1,219 @@
+# Happy Events Photo Booth - Lisboa. Single source of truth for every page.
+# Any text can be {pt: ..., en: ...}. Change a fact here, run `python3 build.py`, push.
+
+name: Happy Events Photo Booth Lisboa
+short_name: Happy Events Lisboa
+# Free GitHub Pages address. If you ever buy a domain, change this one line (no trailing slash).
+url: https://asadkarim.github.io/happy-events-lisbon
+email: bookings.happyevents@gmail.com
+# Same HoneyBook booking form as the Atlanta site. Every "check my date" button uses it.
+booking_url: https://happyevents258762.hbportal.co/public/Booking/1-Happy_Events_Booking_Form
+# Portuguese phone / WhatsApp. Leave empty until you have one; the site then shows email + form only.
+phone: ""
+phone_e164: ""
+whatsapp: ""
+instagram: https://www.instagram.com/happyeventsphotobooths/
+atlanta_site: https://happyeventsphotobooth.com
+geo: {lat: 38.7223, lng: -9.1393}
+
+# Prices are not shown until euro prices are set. Example: prices: {open-air-booth: 450, ...}
+prices: {}
+price_hours: 2
+
+stats:
+  events: "200+"
+  guests: "60,000+"
+
+awards:
+  - {name: "The Knot Best of Weddings Hall of Fame", img: assets/img/badges/hall-of-fame.webp}
+  - {name: "The Knot Best of Weddings 2026", img: assets/img/badges/bow-2026.webp}
+  - {name: "The Knot Best of Weddings 2025", img: assets/img/badges/bow-2025.webp}
+  - {name: "The Knot Best of Weddings 2024", img: assets/img/badges/bow-2024.webp}
+  - {name: "The Knot Best of Weddings 2023", img: assets/img/badges/bow-2023.webp}
+  - {name: "WeddingWire Couples Choice Awards 2024", img: assets/img/badges/ww-2024.webp}
+  - {name: "100+ Google reviews", img: assets/img/badges/google-100.webp}
+
+booths:
+  - key: open-air-booth
+    image: assets/img/prints-meraris.webp
+    name: {pt: "Photo Booth com Impressões", en: "Photo Booth with Prints"}
+    alt: {pt: "Photo booth com impressões numa festa de casamento e tira de fotos personalizada", en: "Photo booth with prints at a wedding reception with a custom printed photo strip"}
+    summary:
+      pt: A nossa cabine mais pedida. Um estúdio aberto que imprime tiras de fotos com qualidade de laboratório em segundos, com o vosso design personalizado, além de GIFs e boomerangs.
+      en: Our most booked booth. An open-air studio booth that prints lab-quality photo strips in seconds with your custom design, plus GIFs and boomerangs.
+    features:
+      pt: [Cabe um grupo grande numa só foto, Fundo em lantejoulas ou branco, Fotos GIFs e boomerangs, Impressões ilimitadas 5x15 ou 10x15 cm, Template de impressão personalizado, Envio direto para o telemóvel]
+      en: [Fits big groups in one shot, Sequin or white backdrop, Photos GIFs and boomerangs, Unlimited 2x6 strips or 4x6 prints, Custom print template, Send to phone from the booth]
+  - key: 360-video-booth
+    image: assets/img/360-confetti.webp
+    name: {pt: "Plataforma 360º", en: "360 Video Booth"}
+    alt: {pt: "Casal a dançar numa plataforma 360 com confetis a cair", en: "Couple dancing on a 360 video booth platform as confetti falls"}
+    summary:
+      pt: Os convidados sobem a uma plataforma e um braço rotativo filma um vídeo em câmara lenta à volta deles, com a música que escolherem.
+      en: Guests step onto a platform while a rotating arm films a slow-motion video all the way around them, set to the song you pick.
+    features:
+      pt: [Plataforma para até 4 pessoas, Câmara lenta e efeitos de velocidade, Overlay com nomes data ou logótipo, Passadeira vermelha e baias, Partilha digital imediata, Assistente que dirige cada volta]
+      en: [Platform for up to 4 people, Slow motion and speed-ramp effects, Overlay with names date or logo, Red carpet and stanchions, Instant digital sharing, Attendant who directs every spin]
+  - key: glam-booth
+    image: assets/img/bw-couple-strip.webp
+    name: {pt: "Glam Booth", en: "Glam Photo Booth"}
+    alt: {pt: "Retrato glam a preto e branco de um casal com a sua tira de fotos", en: "Black and white glam portrait of a couple with their photo strip"}
+    summary:
+      pt: Iluminação de estúdio e um acabamento suave a preto e branco que deixa cada convidado com ar de capa de revista.
+      en: Studio lighting and a soft black-and-white finish that makes every guest look magazine-ready.
+    features:
+      pt: [Iluminação de estúdio, Filtro beauty a preto e branco, Impressões em alta resolução, Fundo branco limpo, Template personalizado, Assistente incluído]
+      en: [Studio lighting, Black-and-white beauty filter, High-resolution prints, Clean white backdrop, Custom print template, Attendant included]
+  - key: roaming-booth
+    image: assets/img/roaming-booth.webp
+    name: {pt: "Photo Booth Itinerante", en: "Roaming Photo Booth"}
+    alt: {pt: "Ecrã do photo booth itinerante com noiva e amigas e design personalizado", en: "Roaming photo booth screen showing a bride and friends with a custom design"}
+    summary:
+      pt: A cabine vai ter com os convidados. Um assistente percorre a sala com uma cabine portátil e iluminação de estúdio e fotografa grupos nas mesas e na pista.
+      en: The booth comes to your guests. An attendant carries a handheld booth with studio-style light around the room and captures groups at tables and on the dance floor.
+    features:
+      pt: [O assistente circula por todo o evento, Fotos onde os convidados estão, Luz anelar para fotos favoráveis, Overlay com nomes ou logótipo, Partilha digital imediata, Galeria online depois do evento]
+      en: [Attendant roams the whole event, Captures guests where they are, Ring light for flattering photos, Overlay with names or logo, Instant digital sharing, Online gallery after the event]
+  - key: enclosed-booth
+    image: assets/img/enclosed-green.webp
+    name: {pt: "Cabine Fechada LED", en: "Enclosed LED Photo Booth"}
+    alt: {pt: "Interior da cabine fechada com luzes LED verdes quiosque e impressora", en: "Inside the enclosed LED photo booth glowing green with kiosk and printer"}
+    summary:
+      pt: Uma cabine branca iluminada com LEDs de cor à escolha. Os convidados têm um pouco de privacidade para serem tão divertidos quanto quiserem.
+      en: A white enclosure lit with color-changing LEDs. Guests get a little privacy to be as silly as they like.
+    features:
+      pt: [LEDs na cor do vosso evento, Espaço privado dentro da cabine, Impressões e cópias digitais, Adereços e template personalizado, Ideal para grupos pequenos, Assistente incluído]
+      en: [LEDs in your event color, Private space inside the booth, Instant prints and digital copies, Props and custom template, Great for small groups, Attendant included]
+  - key: digital-booth
+    image: assets/img/digital-kiosk.webp
+    name: {pt: "Selfie Booth Digital", en: "Digital Selfie Booth"}
+    alt: {pt: "Quiosque digital com luz anelar e flash de estúdio num espaço de eventos", en: "Digital selfie booth kiosk with ring light and studio flash at a venue"}
+    summary:
+      pt: O mesmo estúdio do photo booth com impressões, sem impressora. Fotos, GIFs e boomerangs vão direto para o telemóvel dos convidados.
+      en: The same studio booth without the printer. Photos, GIFs and boomerangs go straight to guests' phones in seconds.
+    features:
+      pt: [Fotos digitais ilimitadas, GIFs e boomerangs, Partilha digital imediata, Overlays com a vossa marca, Galeria online, Impressões opcionais]
+      en: [Unlimited digital photos, GIFs and boomerangs, Instant digital sharing, Branded overlays, Online gallery, Prints can be added]
+
+included:
+  pt: [Entrega montagem e desmontagem, Assistente simpático no local, Template personalizado com nomes ou logótipo, Sessões ilimitadas, Adereços (chapéus óculos e placas), Fundo em lantejoulas ou branco, Partilha digital imediata por QR code, Galeria online com todas as fotos]
+  en: [Delivery setup and breakdown, Friendly on-site attendant, Custom template with your names or logo, Unlimited sessions, Props such as hats glasses and signs, Sequin or white backdrop, Instant digital sharing by QR code, Online gallery of every photo]
+
+addons:
+  pt: [Impressões instantâneas ilimitadas, Parede de sebe verde, Néon personalizado com nomes ou logótipo, Livro de convidados com scrapbook, Audio guest book (mensagens de voz), Adereços temáticos premium, Passadeira vermelha e baias, Horas extra]
+  en: [Unlimited instant prints, Green hedge wall backdrop, Custom neon sign with names or logo, Scrapbook guest book, Audio guest book (voice messages), Premium themed props, Red carpet and stanchions, Extra hours]
+
+events:
+  - image: assets/img/hedge-wedding.webp
+    name: {pt: "Casamentos", en: "Weddings"}
+    alt: {pt: "Convidados de casamento em frente a uma parede de sebe com sinal dourado", en: "Wedding party in front of a hedge wall with a gold script sign"}
+    text: {pt: "Templates a condizer com os convites, livro de convidados com scrapbook e um momento 360 na pista de dança.", en: "Templates that match your invitations, a scrapbook guest book and a 360 moment on the dance floor."}
+  - image: assets/img/corp-neon.webp
+    name: {pt: "Eventos corporativos e ativações de marca", en: "Corporate events and brand activations"}
+    alt: {pt: "Convidado num evento corporativo junto a um néon com o nome da empresa", en: "Corporate guest beside a custom neon company sign"}
+    text: {pt: "Overlays com logótipo, néon personalizado e partilha rápida que põe a vossa marca em todos os telemóveis.", en: "Logo overlays, custom neon and fast sharing that puts your brand on every phone."}
+  - image: assets/img/birthday-home-setup.webp
+    name: {pt: "Aniversários e festas privadas", en: "Birthdays and private parties"}
+    alt: {pt: "Photo booth com impressora e adereços montado numa festa de aniversário em casa", en: "Photo booth with printer and props set up for a birthday party at home"}
+    text: {pt: "Do primeiro aniversário aos 80 anos, a cabine diverte todas as idades.", en: "From first birthdays to 80th, the booth keeps every age busy."}
+  - image: assets/img/holiday.webp
+    name: {pt: "Batizados, festas de Natal e fim de ano", en: "Christenings, Christmas and New Year parties"}
+    alt: {pt: "Convidados numa festa de Natal no photo booth", en: "Guests at a holiday party in the photo booth"}
+    text: {pt: "Designs de época, impressões com a data e uma recordação para cada família levar para casa.", en: "Seasonal designs, dated prints and a keepsake for every family to take home."}
+
+reviews:
+  - {name: Linda M., event: Wedding, text: "I would highly recommend Happy Events to anyone interested in doing a photo booth at their wedding. Max, who helped set up the booth and print out the photos, was incredibly professional and super nice to our guests."}
+  - {name: Syretta H., event: Company holiday party, text: "Happy Events did a wonderful job at our company's holiday party this year! The graphic designed for our photo strip was a perfect fit for our logo and the pics turned out great!"}
+  - {name: Archit P., event: Wedding, text: "This was a hit at our wedding! Everyone enjoyed it! Happy Events created the art work for the pictures exactly as we asked. They were super easy to work with."}
+  - {name: Taylor, event: Wedding, text: "Easy, no stress, customizable, and the staff was amazing! I didn't have to do anything at all, they took care of everything and all of the guests loved taking pictures!"}
+
+# Service areas = the same 10 areas as the Google Business Profile.
+areas:
+  - slug: lisboa
+    name: Lisboa
+    kind: {pt: "cidade", en: "city"}
+    intro:
+      pt: Estamos sediados em Lisboa e fazemos eventos em toda a cidade, do Chiado e Baixa às Avenidas Novas, Belém e Alcântara. Hotéis na Avenida da Liberdade, palácios históricos, rooftops e espaços junto ao rio são onde mais trabalhamos.
+      en: We are based in Lisbon and work all over the city, from Chiado and Baixa to Avenidas Novas, Belém and Alcântara. Hotels on Avenida da Liberdade, historic palaces, rooftops and riverside venues are where we work most.
+    focus: {pt: "Casamentos em palácios e hotéis, festas corporativas no centro e aniversários.", en: "Palace and hotel weddings, corporate parties downtown and birthdays."}
+  - slug: parque-das-nacoes
+    name: Parque das Nações
+    kind: {pt: "bairro", en: "neighbourhood"}
+    intro:
+      pt: O Parque das Nações é um dos principais polos empresariais de Lisboa, com sedes de empresas, centros de congressos e hotéis junto ao Tejo. É a zona ideal para festas de empresa, conferências e ativações de marca com photo booth.
+      en: Parque das Nações is one of Lisbon's main business hubs, with company headquarters, conference centres and riverside hotels. It is the natural home for company parties, conferences and brand activations with a photo booth.
+    focus: {pt: "Eventos corporativos, conferências, feiras e ativações de marca.", en: "Corporate events, conferences, trade shows and brand activations."}
+  - slug: oeiras
+    name: Oeiras
+    kind: {pt: "concelho", en: "municipality"}
+    intro:
+      pt: Oeiras concentra grandes parques empresariais como o Lagoas Park e o Taguspark, além de quintas e espaços junto ao mar em Paço de Arcos e Algés. Levamos o photo booth a festas de Natal de empresa, team buildings e casamentos.
+      en: Oeiras is home to large business parks such as Lagoas Park and Taguspark, plus estates and seaside venues in Paço de Arcos and Algés. We bring the booth to company Christmas parties, team buildings and weddings.
+    focus: {pt: "Festas de empresa, team buildings e casamentos na linha.", en: "Company parties, team buildings and weddings along the coast."}
+  - slug: sintra
+    name: Sintra
+    kind: {pt: "concelho", en: "municipality"}
+    intro:
+      pt: Sintra é um dos destinos de casamento mais procurados de Portugal, com palácios, quintas históricas e jardins na serra. O nosso photo booth com impressões e a plataforma 360º são perfeitos para receções em quintas e hotéis de Sintra.
+      en: Sintra is one of Portugal's most sought-after wedding destinations, with palaces, historic quintas and gardens in the hills. Our photo booth with prints and 360 booth are made for receptions at Sintra quintas and hotels.
+    focus: {pt: "Casamentos em quintas e palácios, casamentos de destino.", en: "Quinta and palace weddings, destination weddings."}
+  - slug: cascais
+    name: Cascais
+    kind: {pt: "concelho", en: "municipality"}
+    intro:
+      pt: Cascais junta casamentos junto ao mar, fortes históricos, hotéis de luxo e a marina. Montamos photo booths em terraços e salões, com fundos e templates a condizer com a decoração.
+      en: Cascais brings together seaside weddings, historic forts, luxury hotels and the marina. We set up booths on terraces and in ballrooms, with backdrops and templates matched to your décor.
+    focus: {pt: "Casamentos à beira-mar, hotéis de luxo e eventos privados.", en: "Seaside weddings, luxury hotels and private events."}
+  - slug: estoril
+    name: Estoril
+    kind: {pt: "vila", en: "town"}
+    intro:
+      pt: O Estoril é conhecido pelos seus hotéis clássicos, pelo casino e pelos espaços junto à praia. É um local muito escolhido para casamentos elegantes, galas e eventos de empresa.
+      en: Estoril is known for its classic hotels, the casino and beachfront venues. It is a favourite for elegant weddings, galas and company events.
+    focus: {pt: "Galas, casamentos elegantes e eventos em hotéis.", en: "Galas, elegant weddings and hotel events."}
+  - slug: almada
+    name: Almada
+    kind: {pt: "concelho", en: "municipality"}
+    intro:
+      pt: Do outro lado do Tejo, Almada tem espaços com vista para Lisboa, quintas e restaurantes na Costa da Caparica. Atravessamos a ponte para casamentos, aniversários e festas de empresa.
+      en: Across the Tagus, Almada has venues with views of Lisbon, estates and restaurants along Costa da Caparica. We cross the bridge for weddings, birthdays and company parties.
+    focus: {pt: "Casamentos com vista para Lisboa, aniversários e festas na Costa.", en: "Weddings with Lisbon views, birthdays and beach parties."}
+  - slug: loures
+    name: Loures
+    kind: {pt: "concelho", en: "municipality"}
+    intro:
+      pt: Loures, mesmo ao lado do Parque das Nações, tem muitas quintas e salões de festas para casamentos, batizados e aniversários, além de empresas na zona oriental.
+      en: Loures, right next to Parque das Nações, has many quintas and event halls for weddings, christenings and birthdays, plus companies on the eastern side of Lisbon.
+    focus: {pt: "Casamentos em quintas, batizados e festas de família.", en: "Quinta weddings, christenings and family parties."}
+  - slug: amadora
+    name: Amadora
+    kind: {pt: "concelho", en: "municipality"}
+    intro:
+      pt: A Amadora fica a poucos minutos do centro de Lisboa. Fazemos aniversários, festas de escola, finalistas e eventos de empresa com photo booth em toda a Amadora.
+      en: Amadora is a few minutes from central Lisbon. We do birthdays, school parties, graduation parties and company events with a photo booth across Amadora.
+    focus: {pt: "Aniversários, festas de escola e eventos de empresa.", en: "Birthdays, school parties and company events."}
+  - slug: setubal
+    name: Setúbal
+    kind: {pt: "distrito", en: "district"}
+    intro:
+      pt: Setúbal, a Arrábida e a zona de Comporta são cada vez mais escolhidas para casamentos ao ar livre e casamentos de destino. Levamos o photo booth até ao vosso espaço, com montagem completa.
+      en: Setúbal, Arrábida and the Comporta area are increasingly chosen for outdoor and destination weddings. We bring the booth to your venue with full setup.
+    focus: {pt: "Casamentos ao ar livre e casamentos de destino.", en: "Outdoor weddings and destination weddings."}
+
+faq:
+  - q: {pt: "Quanto custa alugar um photo booth em Lisboa?", en: "How much does a photo booth rental cost in Lisbon?"}
+    a: {pt: "O preço depende da cabine, do número de horas, da data e do local. Enviem-nos a data e o local e respondemos com um orçamento completo com a deslocação incluída.", en: "The price depends on the booth, the number of hours, the date and the venue. Send us your date and venue and we reply with a full quote with travel included."}
+  - q: {pt: "O photo booth imprime fotos?", en: "Do your photo booths print photos?"}
+    a: {pt: "Sim. O photo booth com impressões, a cabine fechada e o glam booth imprimem tiras e fotos ilimitadas em segundos com o vosso design. Todas as cabines enviam também cópias digitais para o telemóvel.", en: "Yes. The photo booth with prints, the enclosed booth and the glam booth print unlimited strips or photos in seconds with your design. Every booth also sends digital copies to guests' phones."}
+  - q: {pt: "O assistente está incluído?", en: "Is an attendant included?"}
+    a: {pt: "Sim. Cada aluguer inclui um membro da equipa que monta, ajuda os convidados, arruma os adereços e desmonta no fim.", en: "Yes. Every rental includes a team member who sets up, helps guests, keeps the props tidy and packs up after."}
+  - q: {pt: "Com quanto tempo de antecedência devo reservar?", en: "How far ahead should I book?"}
+    a: {pt: "Assim que tiverem data e local. Os sábados de maio a outubro e as festas de Natal de dezembro esgotam primeiro.", en: "As soon as you have a date and venue. Saturdays from May to October and December Christmas parties fill up first."}
+  - q: {pt: "Que zonas servem?", en: "Which areas do you serve?"}
+    a: {pt: "Estamos em Lisboa e servimos toda a área metropolitana, incluindo Parque das Nações, Oeiras, Sintra, Cascais, Estoril, Almada, Loures, Amadora e Setúbal. Para outros locais em Portugal, peçam orçamento.", en: "We are in Lisbon and serve the whole metro area, including Parque das Nações, Oeiras, Sintra, Cascais, Estoril, Almada, Loures, Amadora and Setúbal. For other places in Portugal, ask for a quote."}
+  - q: {pt: "Podem personalizar o template das fotos?", en: "Can we customize the photo template?"}
+    a: {pt: "Sim. Desenhamos o template ou overlay com os vossos nomes, data, cores ou logótipo e enviamos para aprovação antes do evento.", en: "Yes. We design your print or video overlay with your names, date, colors or logo and send it for approval before the event."}
+  - q: {pt: "Quanto espaço é preciso?", en: "How much space does a photo booth need?"}
+    a: {pt: "Cerca de 3 x 3 metros perto de uma tomada para as cabines abertas, glam e digital. A cabine fechada e a plataforma 360º precisam de um pouco mais de espaço.", en: "About 3 x 3 metres near a power outlet for the open-air, glam and digital booths. The enclosed booth and the 360 platform need a little more room."}
+  - q: {pt: "Falam inglês?", en: "Do you speak English?"}
+    a: {pt: "Sim. Trabalhamos em português e inglês, e muitos dos nossos clientes são casais de outros países a casar em Portugal.", en: "Yes. We work in English and Portuguese, and many of our clients are couples from abroad getting married in Portugal."}

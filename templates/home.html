@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% import "parts.html" as p with context %}
+{% block main %}
+<section class="hero-lux band">
+  <div class="wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">{{ ui.hero_eyebrow }}</p>
+      <h1>{{ ui.hero_h1 | safe }}</h1>
+      <p class="answer">{{ ui.hero_answer }}</p>
+      <div class="cta-row"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a><a class="btn btn-line" href="#booths">{{ ui.hero_more }}</a></div>
+      <ul class="event-links">{% for e in site.events %}<li><a href="#events">{{ T(e.name) }}</a></li>{% endfor %}</ul>
+      <div class="trustline"><span>{{ ui.trust1 | safe }}</span><span>{{ ui.trust2 | safe }}</span><span>{{ ui.trust3 | safe }}</span></div>
+    </div>
+    <div class="frame-stack">
+      <span class="frame-caption">{{ ui.hero_caption }}</span>
+      <figure class="frame frame-main" style="margin:0"><img src="{{ r }}assets/img/hero-andrea-anderson.webp" alt="{{ ui.hero_alt }}" width="1000" height="1250" fetchpriority="high"></figure>
+    </div>
+  </div>
+</section>
+{{ p.awards() }}
+<section class="band"><div class="wrap narrow" style="text-align:center"><p class="eyebrow">{{ ui.new_eyebrow }}</p><h2 style="margin:12px 0">{{ ui.new_title | safe }}</h2><p class="lede">{{ ui.new_text }}</p></div></section>
+<section class="band blush" id="booths"><div class="wrap">
+  <div class="head"><p class="eyebrow">{{ ui.booths_eyebrow }}</p><h2>{{ ui.booths_h2 | safe }}</h2><p class="lede">{{ ui.booths_lede }}</p></div>
+  {{ p.booth_cards() }}{{ p.help_card() }}
+</div></section>
+<section class="band"><div class="wrap">{{ p.split("assets/img/strips-in-hand.webp", ui.design_alt, ui.design_eyebrow, ui.design_h2, ui.design_text, ui.design_bullets) }}</div></section>
+<section class="band blush"><div class="wrap">{{ p.split("assets/img/lakeside-setup.webp", ui.service_alt, ui.service_eyebrow, ui.service_h2, ui.service_text, ui.service_bullets, True) }}</div></section>
+<section class="band"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.steps_eyebrow }}</p><h2>{{ ui.steps_h2 }}</h2></div>{{ p.steps() }}</div></section>
+<section class="band blush" id="included"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.incl_eyebrow }}</p><h2>{{ ui.incl_h2 }}</h2></div>{{ p.included() }}</div></section>
+<section class="band" id="events"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.events_eyebrow }}</p><h2>{{ ui.events_h2 }}</h2></div>{{ p.events() }}</div></section>
+<section class="band blush"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.areas_eyebrow }}</p><h2>{{ ui.areas_h2 }}</h2><p class="lede">{{ ui.areas_lede }}</p></div>{{ p.area_grid() }}</div></section>
+<section class="band" id="reviews"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.reviews_eyebrow }}</p><h2>{{ ui.reviews_h2 }}</h2></div>{{ p.reviews() }}</div></section>
+<section class="band blush" id="faq"><div class="wrap two">
+  <div><p class="eyebrow">{{ ui.faq_eyebrow }}</p><h2 style="margin-top:14px">{{ ui.faq_h2 }}</h2><p class="lede" style="margin-top:14px"><a href="{{ link('faq') }}">{{ ui.faq_more }}</a></p></div>
+  <div>{{ p.faq(site.faq[:5]) }}</div>
+</div></section>
+{% endblock %}

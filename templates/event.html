@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% import "parts.html" as p with context %}
+{% set crumbs = [(ui.crumb_home, link('home')), (ui['nav_' ~ ev], '')] %}
+{% block main %}
+<section class="band"><div class="wrap">
+  <div class="split">
+    <figure class="frame" style="margin:0"><img src="{{ r }}{{ ui[ev ~ '_image'] }}" alt="{{ ui[ev ~ '_alt'] }}" fetchpriority="high"></figure>
+    <div class="split-copy"><h1>{{ ui[ev ~ '_h1'] | safe }}</h1><p class="lede">{{ ui[ev ~ '_intro'] }}</p>
+      <ul class="checks" style="grid-template-columns:1fr">{% for x in ui[ev ~ '_points'] %}<li>{{ p.check() }}{{ x }}</li>{% endfor %}</ul>
+      <p class="cta-row"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a></p></div>
+  </div>
+</div></section>
+{{ p.awards() }}
+<section class="band blush"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.booths_eyebrow }}</p><h2>{{ ui.booths_h2 | safe }}</h2></div>{{ p.booth_cards() }}</div></section>
+<section class="band"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.steps_eyebrow }}</p><h2>{{ ui.steps_h2 }}</h2></div>{{ p.steps() }}</div></section>
+<section class="band blush"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.areas_eyebrow }}</p><h2>{{ ui.areas_h2 }}</h2></div>{{ p.area_grid() }}</div></section>
+<section class="band"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.reviews_eyebrow }}</p><h2>{{ ui.reviews_h2 }}</h2></div>{{ p.reviews() }}</div></section>
+{% endblock %}

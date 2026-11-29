@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% import "parts.html" as p with context %}
+{% set crumbs = [(ui.crumb_home, link('home')), (ui.nav_contact, '')] %}
+{% block main %}
+<section class="band"><div class="wrap narrow"><h1>{{ ui.contact_h1 | safe }}</h1><p class="lede" style="margin:18px 0 24px">{{ ui.contact_intro }}</p>
+<p class="cta-row"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.contact_form }}</a><a class="btn btn-line" href="mailto:{{ site.email }}">{{ site.email }}</a></p></div></section>
+<section class="band blush"><div class="wrap"><div class="head"><p class="eyebrow">{{ ui.steps_eyebrow }}</p><h2>{{ ui.steps_h2 }}</h2></div>{{ p.steps() }}</div></section>
+{% endblock %}
