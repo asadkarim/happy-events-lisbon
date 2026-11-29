@@ -4,13 +4,15 @@
 All links are relative, so the same build works on GitHub Pages (/happy-events-lisbon/),
 on a custom domain, or opened from a folder.
 """
-import json, shutil, datetime
+import json, os, shutil, datetime
 from pathlib import Path
 import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).parent
-DIST = ROOT / "dist"
+DIST = ROOT / os.environ.get("OUT", "dist")
+# PREVIEW=1 makes every link end in index.html (for hosts without folder index pages)
+PREVIEW = os.environ.get("PREVIEW") == "1"
 site = yaml.safe_load((ROOT / "data/site.yaml").read_text(encoding="utf-8"))
 UI = yaml.safe_load((ROOT / "data/ui.yaml").read_text(encoding="utf-8"))
 
@@ -63,6 +65,8 @@ def render(template, lang, key, title, desc, **extra):
 
     def link(k, l=lang):
         p = PATHS[k][l]
+        if PREVIEW:
+            return r + p + "index.html"
         return (r + p) if (r + p) else "./"
 
     def T(x):
