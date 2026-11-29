@@ -8,6 +8,7 @@
       <h1>{{ ui.hero_h1 | safe }}</h1>
       <p class="answer">{{ ui.hero_answer }}</p>
       <div class="cta-row"><a class="btn btn-red" href="{{ site.booking_url }}" rel="noopener">{{ ui.cta_date }}</a><a class="btn btn-line" href="#booths">{{ ui.hero_more }}</a></div>
+      <p style="margin-top:18px;color:var(--muted)">{{ ui.contact_phone }}: <a class="tel" href="tel:{{ site.phone_e164 }}">{{ site.phone }}</a> · <a href="{{ site.whatsapp }}" rel="noopener">WhatsApp</a></p>
       <ul class="event-links">{% for e in site.events %}<li><a href="#events">{{ T(e.name) }}</a></li>{% endfor %}</ul>
       <div class="trustline"><span>{{ ui.trust1 | safe }}</span><span>{{ ui.trust2 | safe }}</span><span>{{ ui.trust3 | safe }}</span></div>
     </div>

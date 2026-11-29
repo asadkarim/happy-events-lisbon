@@ -9,9 +9,9 @@ email: bookings.happyevents@gmail.com
 # Same HoneyBook booking form as the Atlanta site. Every "check my date" button uses it.
 booking_url: https://happyevents258762.hbportal.co/public/Booking/1-Happy_Events_Booking_Form
 # Portuguese phone / WhatsApp. Leave empty until you have one; the site then shows email + form only.
-phone: ""
-phone_e164: ""
-whatsapp: ""
+phone: "+351 920 292 846"
+phone_e164: "+351920292846"
+whatsapp: https://wa.me/351920292846
 instagram: https://www.instagram.com/happyeventsphotobooths/
 atlanta_site: https://happyeventsphotobooth.com
 geo: {lat: 38.7223, lng: -9.1393}
